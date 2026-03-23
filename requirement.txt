@@ -1,0 +1,4 @@
+av>=16.1.0
+insightface
+numpy
+onnxruntime-gpu
